@@ -1,0 +1,9 @@
+{
+  "action": "read_data",
+  "resource": "passport-scan-042",
+  "context": {
+    "resource_type": "personal_data",
+    "cross_border_transfer": true,
+    "fz152_cross_border_approved": false
+  }
+}

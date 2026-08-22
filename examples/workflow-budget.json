@@ -1,0 +1,7 @@
+{
+  "action": "workflow.step",
+  "resource": "workflow_run:daily-support-digest",
+  "context": {
+    "budget_exceeded": true
+  }
+}
